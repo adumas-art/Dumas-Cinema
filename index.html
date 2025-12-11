@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Cinema Showcase</title>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <h1>CINEMA</h1>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#now-showing">Now Showing</a></li>
+      <li><a href="#directors-cut">Director’s Cut</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Image Section -->
+  <section id="hero" class="hero">
+    <img src="img/project2-2.gif" alt="Cinema Marquee - Dumas Theater">
+    <div class="hero-text">
+    
+    </div>
+  </section>
+
+  <!-- Now Showing Carousel -->
+<section id="now-showing" class="carousel">
+    <h2>NOW SHOWING</h2>
+    <div class="carousel-track">
+      <div class="carousel-slide">
+        <img src="img/sabrinaposter.jpg" alt="Sabrina">
+        <img src="img/whenharrymetsally.jpeg" alt="When Harry Met Sally">
+        <img src="img/prideandprejudiceposter.jpg" alt="Pride & Prejudice">
+
+         <img src="img/sabposter2.jpg" alt="Sabrina">
+        <img src="img/whenharrymetsally2.jpg" alt="When Harry Met Sally">
+        <img src="img/pandpposter2.jpg" alt="Pride & Prejudice">
+
+
+      </div>
+      <!-- duplicate for smooth infinite scroll -->
+      <div class="carousel-slide">
+        <img src="img/sabrinaposter.jpg" alt="Sabrina">
+        <img src="img/whenharrymetsally.jpeg" alt="When Harry Met Sally">
+        <img src="img/prideandprejudiceposter.jpg" alt="Pride & Prejudice">
+
+        <img src="img/sabposter2.jpg" alt="Sabrina">
+        <img src="img/whenharrymetsally2.jpg" alt="When Harry Met Sally">
+        <img src="img/pandpposter2.jpg" alt="Pride & Prejudice">
+
+      </div>
+
+    </div>
+
+    <!-- Showtimes Area -->
+<div class="showtimes">
+  <h3>Showtimes</h3>
+
+  <div class="showtime-grid">
+    <a href="sabrina.html" class="showtime-card">
+      <h4>Theater 1 – Sabrina</h4>
+      <p>1:00 PM | 4:00 PM | 7:00 PM</p>
+    </a>
+
+    <a href="whms.html" class="showtime-card">
+      <h4>Theater 2 – When Harry Met Sally</h4>
+      <p>2:00 PM | 5:00 PM | 8:00 PM</p>
+    </a>
+
+    <a href="pridenp.html" class="showtime-card">
+      <h4>Theater 3 – Pride & Prejudice</h4>
+      <p>12:30 PM | 3:30 PM | 6:30 PM</p>
+    </a>
+  </div>
+</div>
+
+  </section>
+
+  <section id="directors-cut" class="directors-cut">
+  <!-- Left column: Photo strip -->
+  <div class="director-column photo-column">
+    <img src="img/Photo strips-2.jpg" alt="Photo strip of Alyssa" class="director-photo">
+  </div>
+
+  <!-- Right column: Text -->
+  <div class="director-column text-column">
+    <!-- About Me box -->
+    <div class="about-box">
+      <h3>Director’s Cut: About Me</h3>
+      <p>
+        Hi, my name is Alyssa Dumas and a little about me. I’m 20 years old and a junior at the University of San Francisco. I love TV and movies. I usually have a show playing in the background at all times, sometimes even during class, which means I rarely miss a new Netflix show or movie when it comes out.
+      </p>
+      <p>
+        I love all kinds of movies except horror. I think they’re all bad, and I’m not a huge fan of world ending or apocalyptic stories or anything with zombies in it. But anyways, I grew up going to the theater with my family almost every Friday night. It holds a special place in my heart because it was one of the ways we spent time together and ate yummy snacks. Now that I’m in college, I try to go whenever I can or host movie marathons at my apartment. My roommates and I do a Harry Potter marathon every year before winter break, and it’s more than just watching a movie. It’s about the people you watch them with.
+      </p>
+    </div>
+
+    <!-- Movie Snacks + Slideshow wrapper -->
+    <div class="snack-wrapper">
+      <div class="snack-box">
+        <h4>Movie Snacks</h4>
+        <p>
+          I do not play about movie snacks. The most important part of going to the movies is all the snacks. First, you need classic butter popcorn, but you have to ask for extra extra butter. The butter must be artery clogging. If you want to go a little crazy, you can ask for a butter and caramel corn mix. Then, candy. I usually go for Sour Patch Kids, Sour Ropes, or Sour Skittles, the kind that hurt the top of your mouth if you eat the whole bag. If I’m in a chocolate mood, I’ll get Kit Kats or Dibs. If I’m in the mood for ice cream, I’ll grab an M&M cookie sandwich. For drinks, I usually sneak my water bottle in, but if anyone wants to share an ICEE, I’ll happily share. I only like the blue-red mix, but more blue than red. Obviously. 
+      
+        </p>
+
+      </div>
+
+      <!-- Snack slideshow only next to snack box -->
+      <div class="slideshow-column">
+        <div class="snack-slideshow">
+          <input type="radio" name="snack" id="snack1" checked>
+          <input type="radio" name="snack" id="snack2">
+          <input type="radio" name="snack" id="snack3">
+          <input type="radio" name="snack" id="snack4">
+          <input type="radio" name="snack" id="snack5">
+
+          <div class="slides">
+            <img src="img/popcorn.png" alt="Buttery Popcorn" class="slide slide1">
+            <img src="img/sourpatch.webp" alt="Sour Patch Kids" class="slide slide2">
+            <img src="img/icee.png" alt="Blue and Red ICEE" class="slide slide3">
+            <img src="img/kitkat.jpeg.webp" alt="Kit Kat Bar" class="slide slide4">
+            <img src="img/cookiesandwich.jpeg.webp" alt="M&M Cookie Sandwich" class="slide slide5">
+          </div>
+
+          <div class="nav">
+            <label for="snack1"></label>
+            <label for="snack2"></label>
+            <label for="snack3"></label>
+            <label for="snack4"></label>
+            <label for="snack5"></label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  </section>
+
+</body>
+</html>
+
